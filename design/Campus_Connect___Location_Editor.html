@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Location Editor — Campus Connect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a4cf67b287b23907===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E07A5F',
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#9A4B00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00494E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6268',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9A442D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBD2',
+        'light-on-secondary-container': '#5D1805',
+        'light-tertiary': '#643412',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAFA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F7FAFA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F4',
+        'light-surface-container': '#ECEEEE',
+        'light-surface-container-high': '#E6E9E8',
+        'light-surface-container-highest': '#E0E3E3',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DAE4E5',
+        'light-on-surface-variant': '#3F4849',
+        'light-outline': '#6F797A',
+        'light-outline-variant': '#BEC8C9',
+        'dark-primary': '#8CD2D8',
+        'dark-on-primary': '#00363A',
+        'dark-primary-container': '#0F6268',
+        'dark-on-primary-container': '#95DBE2',
+        'dark-secondary': '#FFB4A1',
+        'dark-on-secondary': '#5D1805',
+        'dark-secondary-container': '#7F301B',
+        'dark-on-secondary-container': '#FFA087',
+        'dark-tertiary': '#FFB78A',
+        'dark-on-tertiary': '#502504',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E3',
+        'dark-surface': '#101414',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#272B2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E0E3E3',
+        'dark-surface-variant': '#3F4849',
+        'dark-on-surface-variant': '#BEC8C9',
+        'dark-outline': '#899393',
+        'dark-outline-variant': '#3F4849',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Fraunces:wght@600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Admin Shell Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Campus Connect Admin</span>
+        </a>
+
+        <nav aria-label="Admin navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../admin-dashboard/AdminDashboard.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change py-5" data-design-text-token="label-md">Dashboard</a>
+          <a href="../location-editor/LocationEditor.html" class="font-label text-label-md text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-md">Location editor</a>
+          <a href="../audit-history/AuditHistory.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change py-5" data-design-text-token="label-md">Audit history</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../campus-connect-home/CampusConnectHome.html" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low" data-design-text-token="label-sm">Public site</a>
+          <a href="../admin-login/AdminLogin.html" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container-low" data-design-text-token="label-sm">Sign out</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-gutter-md md:px-gutter-xl py-8 md:py-section flex flex-col gap-gutter-lg">
+
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div>
+          <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline mb-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Back to dashboard</span>
+          </a>
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Edit campus location</h1>
+        </div>
+        <span class="font-mono text-mono-sm text-light-primary bg-light-surface-variant px-2.5 py-1 rounded-sm" data-design-text-token="mono-sm">ID: LIB-01</span>
+      </div>
+
+      <!-- Status Banner -->
+      <div id="editor-status-banner" class="hidden rounded bg-light-surface-variant border border-light-outline-variant px-4 py-3 flex items-center justify-between gap-gutter-md">
+        <span id="editor-status-text" class="font-label text-label-md text-light-primary" data-design-text-token="label-md"></span>
+        <a href="../destination-detail/DestinationDetail.html" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">View public page</a>
+      </div>
+
+      <!-- Editor Form -->
+      <form id="location-editor-form" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-6 md:p-8 flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="loc-name" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Destination name</label>
+            <input id="loc-name" type="text" required value="Central Library — Main Reading Hall" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="loc-code" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Room / location code</label>
+            <input id="loc-code" type="text" required value="LIB-01" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-mono text-mono-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="loc-category" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Category</label>
+            <select id="loc-category" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">
+              <option value="facilities" selected>Libraries &amp; Halls</option>
+              <option value="departments">Academic Departments</option>
+              <option value="labs">Labs &amp; Workshops</option>
+              <option value="services">Student Services</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="loc-building" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Building &amp; floor</label>
+            <input id="loc-building" type="text" required value="Academic Block A · Ground &amp; 1st Floor" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="loc-desc" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Verified description &amp; landmark cues</label>
+          <textarea id="loc-desc" rows="3" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">Located directly north of the Central Courtyard Flagpole. Look for the sandstone colonnade and glass double doors facing the main plaza.</textarea>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="loc-hours" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Opening hours (optional)</label>
+            <input id="loc-hours" type="text" value="Mon–Sat, 08:00–20:00" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="loc-contact" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Approved public contact</label>
+            <input id="loc-contact" type="text" value="+91 11 2659 7100" class="w-full rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md py-2.5 px-3 focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+
+        <!-- Actions (Save Draft, Preview & Publish, Deactivate per FR-ADM-003/004/006) -->
+        <div class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+          <button id="deactivate-btn" type="button" class="px-4 py-2.5 rounded border border-light-outline-variant text-light-error font-label text-label-md hover:bg-light-error-container" data-design-text-token="label-md">
+            Deactivate record
+          </button>
+          <div class="flex items-center gap-gutter-sm">
+            <button id="save-draft-btn" type="button" class="px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low" data-design-text-token="label-lg">
+              Save draft
+            </button>
+            <button type="submit" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+              Preview &amp; publish
+            </button>
+          </div>
+        </div>
+      </form>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('location-editor-form');
+      var draftBtn = document.getElementById('save-draft-btn');
+      var deactBtn = document.getElementById('deactivate-btn');
+      var banner = document.getElementById('editor-status-banner');
+      var bannerText = document.getElementById('editor-status-text');
+
+      function showStatus(msg) {
+        banner.classList.remove('hidden');
+        bannerText.textContent = msg;
+      }
+
+      if (draftBtn) {
+        draftBtn.addEventListener('click', function () {
+          showStatus('Draft saved. Not yet visible on the public directory.');
+        });
+      }
+      if (deactBtn) {
+        deactBtn.addEventListener('click', function () {
+          showStatus('Record marked inactive and hidden from public search. Audit event logged.');
+        });
+      }
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          showStatus('Published to public directory. Audit event recorded.');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
