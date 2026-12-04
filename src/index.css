@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #E07A5F;
+  --color-success: #1E6B43;
+  --color-on-success: #FFFFFF;
+  --color-warning: #9A4B00;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #00494E;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F6268;
+  --color-light-on-primary-container: #FFFFFF;
+
+  --color-light-secondary: #9A442D;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDBD2;
+  --color-light-on-secondary-container: #5D1805;
+
+  --color-light-tertiary: #643412;
+  --color-light-on-tertiary: #FFFFFF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F7FAFA;
+  --color-light-on-background: #191C1D;
+  --color-light-surface: #F7FAFA;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F4;
+  --color-light-surface-container: #ECEEEE;
+  --color-light-surface-container-high: #E6E9E8;
+  --color-light-surface-container-highest: #E0E3E3;
+  --color-light-on-surface: #191C1D;
+  --color-light-surface-variant: #DAE4E5;
+  --color-light-on-surface-variant: #3F4849;
+  --color-light-outline: #6F797A;
+  --color-light-outline-variant: #BEC8C9;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-label: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

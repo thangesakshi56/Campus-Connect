@@ -1,0 +1,6 @@
+{
+  "name": "Campus Connect",
+  "description": "Smart Campus Navigation & Information Platform for discovering verified campus buildings, offices, labs, and step-by-step walking directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

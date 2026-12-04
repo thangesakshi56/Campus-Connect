@@ -1,0 +1,297 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination Detail — Campus Connect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a4cf67b287b23907===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E07A5F',
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#9A4B00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#00494E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6268',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9A442D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBD2',
+        'light-on-secondary-container': '#5D1805',
+        'light-tertiary': '#643412',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAFA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F7FAFA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F4',
+        'light-surface-container': '#ECEEEE',
+        'light-surface-container-high': '#E6E9E8',
+        'light-surface-container-highest': '#E0E3E3',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DAE4E5',
+        'light-on-surface-variant': '#3F4849',
+        'light-outline': '#6F797A',
+        'light-outline-variant': '#BEC8C9',
+        'dark-primary': '#8CD2D8',
+        'dark-on-primary': '#00363A',
+        'dark-primary-container': '#0F6268',
+        'dark-on-primary-container': '#95DBE2',
+        'dark-secondary': '#FFB4A1',
+        'dark-on-secondary': '#5D1805',
+        'dark-secondary-container': '#7F301B',
+        'dark-on-secondary-container': '#FFA087',
+        'dark-tertiary': '#FFB78A',
+        'dark-on-tertiary': '#502504',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E3',
+        'dark-surface': '#101414',
+        'dark-surface-container-lowest': '#0B0F0F',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#272B2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E0E3E3',
+        'dark-surface-variant': '#3F4849',
+        'dark-on-surface-variant': '#BEC8C9',
+        'dark-outline': '#899393',
+        'dark-outline-variant': '#3F4849',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Fraunces:wght@600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Primary Header / App Shell -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-30">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../campus-connect-home/CampusConnectHome.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Campus Connect</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../search-results/SearchResults.html" class="font-label text-label-md text-light-primary border-b-2 border-light-primary py-5" data-design-text-token="label-md">Directory</a>
+          <a href="../directions/Directions.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change py-5" data-design-text-token="label-md">Campus map</a>
+          <a href="../campus-connect-home/CampusConnectHome.html#categories-section" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change py-5" data-design-text-token="label-md">Categories</a>
+          <a href="../report-issue/ReportIssue.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change py-5" data-design-text-token="label-md">Report an issue</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="../admin-login/AdminLogin.html" class="inline-flex items-center gap-gutter-xs px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary shrink-0">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-md">Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-gutter-md md:px-gutter-xl py-8 md:py-section flex flex-col gap-gutter-xl">
+
+      <!-- Breadcrumb Back Link -->
+      <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm">
+        <a href="../search-results/SearchResults.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to directory</span>
+        </a>
+        <span class="font-body text-body-sm text-light-on-surface-variant" aria-hidden="true">/</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Central Library</span>
+      </nav>
+
+      <!-- Destination Header Card -->
+      <section class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-6 md:p-8 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-start justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-primary bg-light-surface-variant px-2.5 py-1 rounded-sm" data-design-text-token="mono-sm">LIB-01</span>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-success" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+                <span>Verified · Updated 01 Dec 2026</span>
+              </span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Central Library — Main Reading Hall
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Primary academic library housing the reference desk, quiet reading bays, periodical archives, and student computer terminals.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row md:flex-col gap-gutter-sm shrink-0">
+            <a href="../directions/Directions.html" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions</span>
+              <span data-design-text-token="label-lg">Get directions</span>
+            </a>
+            <button id="share-link-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">share</span>
+              <span id="share-btn-text" data-design-text-token="label-lg">Share link</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Verified Location Metadata Grid (FR-INFO-002: only approved, populated fields) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md pt-6 border-t border-light-outline-variant">
+          <div class="rounded bg-light-surface-container-low p-4 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Building</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Academic Block A</span>
+          </div>
+          <div class="rounded bg-light-surface-container-low p-4 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Floor &amp; Room</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ground &amp; 1st Floor</span>
+          </div>
+          <div class="rounded bg-light-surface-container-low p-4 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Hours (Mon–Sat)</span>
+            <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">08:00–20:00</span>
+          </div>
+          <div class="rounded bg-light-surface-container-low p-4 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Approved Contact</span>
+            <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">+91 11 2659 7100</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Landmark Cues & Accessibility Notes -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <article class="h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Landmark &amp; Entry Cues</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Located directly north of the Central Courtyard Flagpole. Look for the sandstone colonnade and glass double doors facing the main plaza.
+          </p>
+          <div class="pt-2 flex items-center gap-gutter-sm text-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">accessible</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Step-free ramp entrance verified on West side</span>
+          </div>
+        </article>
+
+        <article class="h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Report Incorrect Details</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              If opening hours, room access, or contact details have changed, notify the Campus Coordinator for review.
+            </p>
+          </div>
+          <div>
+            <a href="../report-issue/ReportIssue.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">flag</span>
+              <span data-design-text-token="label-md">Report an issue with this destination</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface py-8">
+      <div class="max-w-6xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Campus Connect</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Verified campus directory · WCAG 2.2 AA accessible · Last audited 03 Dec 2026</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../directions/Directions.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Text-only fallback</a>
+          <a href="../report-issue/ReportIssue.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Report missing place</a>
+          <a href="../admin-login/AdminLogin.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">Staff admin login</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('share-link-btn');
+      var txt = document.getElementById('share-btn-text');
+      if (btn && txt) {
+        btn.addEventListener('click', function () {
+          txt.textContent = 'Link copied';
+          setTimeout(function () { txt.textContent = 'Share link'; }, 2000);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
